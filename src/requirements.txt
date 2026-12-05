@@ -1,0 +1,9 @@
+numpy
+scipy
+sgp4
+astropy
+plotly
+matplotlib
+cartopy
+pyogrio
+shapely
