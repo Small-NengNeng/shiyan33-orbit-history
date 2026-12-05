@@ -8,3 +8,10 @@ Thumbs.db
 .env
 .venv/
 venv/
+
+# Local-only E3 breakup experiment (do not publish)
+src/breakup_viz.py
+output/breakup.html
+output/breakup.en.html
+data/breakup_e3.csv
+LOCAL_BREAKUP.md
