@@ -8,6 +8,10 @@
 | Globe page | [output/globe.html](output/globe.html) | [output/globe.en.html](output/globe.en.html) |
 | Δv four-panel | [output/deltav.html](output/deltav.html) | [output/deltav.en.html](output/deltav.en.html) |
 
+![Δv four-panel · E1–E4](docs/images/deltav-grid.png)
+
+*Δv four-panel (E1–E4): independent timelines, representative keyframes, RTN / Δv toggles.*
+
 Open the HTML files in a browser (offline; Plotly is embedded). Rebuild with `python src/run_all.py`.
 
 **Online (GitHub Pages):** after enabling Pages on `main` / root, the site root redirects to the globe:
