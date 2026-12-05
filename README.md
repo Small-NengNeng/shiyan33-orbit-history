@@ -10,4 +10,10 @@
 
 Open the HTML files in a browser (offline; Plotly is embedded). Rebuild with `python src/run_all.py`.
 
+**Online (GitHub Pages):** after enabling Pages on `main` / root, the site root redirects to the globe:
+
+- https://small-nengneng.github.io/shiyan33-orbit-history/
+- https://small-nengneng.github.io/shiyan33-orbit-history/output/globe.html
+- https://small-nengneng.github.io/shiyan33-orbit-history/output/deltav.html
+
 **Orbit data source:** [Space-Track.org](https://www.space-track.org/) GP/TLE for NORAD 68405 (SHIYAN-33). See [docs/README.md](docs/README.md#21-轨道目录gp--tle) / [docs/README.en.md](docs/README.en.md#21-orbit-catalogue-gp--tle).
